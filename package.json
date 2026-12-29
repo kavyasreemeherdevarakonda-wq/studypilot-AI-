@@ -1,0 +1,15 @@
+{
+  "name": "studypilot-ai",
+  "private": true,
+  "version": "1.0.0",
+  "description": "StudyPilot AI — Production-grade AI-powered personal study assistant",
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build:client": "npm --prefix client run build",
+    "start:server": "npm --prefix server start",
+    "db:migrate": "npm --prefix server run db:migrate",
+    "db:verify": "npm --prefix server run db:verify",
+    "db:seed": "npm --prefix server run db:seed"
+  }
+}
